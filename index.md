@@ -3,7 +3,9 @@
 Platné od 23. 12. 2026  
 Autor aplikace: Petr Dočekal, training.diary.sar.app@gmail.com
 
-SAR Deník je tréninkový deník psovodů záchranných psů. Aplikace funguje bez internetu a nemá žádný server ani uživatelské účty.
+[Uživatelský návod](navod/navod.html) ([PDF](navod/pdf/navod.pdf)) · [Podpora](podpora.html) · [English](#privacy-policy--sar-training-diary)
+
+SAR Deník je tréninkový deník psovodů záchranářských psů. Aplikace funguje bez internetu a nemá žádný server ani uživatelské účty.
 
 ## Jaká data aplikace zpracovává
 
@@ -47,6 +49,8 @@ Změny těchto zásad budou zveřejněny na stejném místě a v další verzi a
 
 Effective 23 December 2026  
 App developer: Petr Dočekal, training.diary.sar.app@gmail.com
+
+[User guide](navod/guide.html) ([PDF](navod/pdf/guide.pdf)) · [Support](podpora.html#sar-training-diary--support)
 
 SAR Training Diary is a training log for search and rescue dog handlers. It works without the internet and has no server and no user accounts.
 
