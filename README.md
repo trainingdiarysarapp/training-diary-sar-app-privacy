@@ -13,7 +13,6 @@ Aplikace je **neveřejná**. Je určená jen pro uzavřený okruh psovodů a jej
 Jen veřejné webové stránky k aplikaci. Zdrojový kód aplikace tu není.
 
 - [Zásady ochrany soukromí](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/)
-- [Uživatelský návod](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/navod/navod.html) ([PDF](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/navod/pdf/navod.pdf))
 - [Podpora a kontakt](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/podpora.html)
 
 © 2026 Petr Dočekal
@@ -33,7 +32,6 @@ The app is **not public**. It is intended only for a closed group of dog handler
 Only the public web pages for the app. The app's source code is not here.
 
 - [Privacy policy](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/#privacy-policy--sar-training-diary)
-- [User guide](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/navod/guide.html) ([PDF](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/navod/pdf/guide.pdf))
 - [Support and contact](https://trainingdiarysarapp.github.io/training-diary-sar-app-privacy/podpora.html#sar-training-diary--support)
 
 © 2026 Petr Dočekal
